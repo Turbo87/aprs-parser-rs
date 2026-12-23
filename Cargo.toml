@@ -15,4 +15,4 @@ rust-version = "1.60.0"
 thiserror = "1.0.59"
 
 [dev-dependencies]
-approx = "0.5.1"
+approx = "0.7.0"
